@@ -1,0 +1,17 @@
+C:\Users\Aluno\Desktop\TrabEPBD\TrabEPBD\TrabEPBD\bin\Debug\net9.0-windows\TrabEPBD.exe
+C:\Users\Aluno\Desktop\TrabEPBD\TrabEPBD\TrabEPBD\bin\Debug\net9.0-windows\TrabEPBD.deps.json
+C:\Users\Aluno\Desktop\TrabEPBD\TrabEPBD\TrabEPBD\bin\Debug\net9.0-windows\TrabEPBD.runtimeconfig.json
+C:\Users\Aluno\Desktop\TrabEPBD\TrabEPBD\TrabEPBD\bin\Debug\net9.0-windows\TrabEPBD.dll
+C:\Users\Aluno\Desktop\TrabEPBD\TrabEPBD\TrabEPBD\bin\Debug\net9.0-windows\TrabEPBD.pdb
+C:\Users\Aluno\Desktop\TrabEPBD\TrabEPBD\TrabEPBD\obj\Debug\net9.0-windows\TrabEPBD.Form1.resources
+C:\Users\Aluno\Desktop\TrabEPBD\TrabEPBD\TrabEPBD\obj\Debug\net9.0-windows\TrabEPBD.csproj.GenerateResource.cache
+C:\Users\Aluno\Desktop\TrabEPBD\TrabEPBD\TrabEPBD\obj\Debug\net9.0-windows\TrabEPBD.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Aluno\Desktop\TrabEPBD\TrabEPBD\TrabEPBD\obj\Debug\net9.0-windows\TrabEPBD.AssemblyInfoInputs.cache
+C:\Users\Aluno\Desktop\TrabEPBD\TrabEPBD\TrabEPBD\obj\Debug\net9.0-windows\TrabEPBD.AssemblyInfo.cs
+C:\Users\Aluno\Desktop\TrabEPBD\TrabEPBD\TrabEPBD\obj\Debug\net9.0-windows\TrabEPBD.csproj.CoreCompileInputs.cache
+C:\Users\Aluno\Desktop\TrabEPBD\TrabEPBD\TrabEPBD\obj\Debug\net9.0-windows\TrabEPBD.dll
+C:\Users\Aluno\Desktop\TrabEPBD\TrabEPBD\TrabEPBD\obj\Debug\net9.0-windows\refint\TrabEPBD.dll
+C:\Users\Aluno\Desktop\TrabEPBD\TrabEPBD\TrabEPBD\obj\Debug\net9.0-windows\TrabEPBD.pdb
+C:\Users\Aluno\Desktop\TrabEPBD\TrabEPBD\TrabEPBD\obj\Debug\net9.0-windows\TrabEPBD.genruntimeconfig.cache
+C:\Users\Aluno\Desktop\TrabEPBD\TrabEPBD\TrabEPBD\obj\Debug\net9.0-windows\ref\TrabEPBD.dll
+C:\Users\Aluno\Desktop\TrabEPBD\TrabEPBD\TrabEPBD\obj\Debug\net9.0-windows\TrabEPBD.Properties.Resources.resources
